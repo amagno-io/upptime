@@ -10,22 +10,17 @@ sites:
   - name: Amagno Business Cloud (Main)
     url: https://amagno.cloud/amagnoservice/amagnoservice.svc
     icon: https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico
-  - name: Amagno Business Cloud (Maintenance)
-    url: https://amagno.cloud/amagnomaintenanceservice/maintenanceservice.svc
-    icon: https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico
   - name: Amagno Business Cloud (Events) 
     url: http://amagno.cloud/amagnoeventservice
     icon: https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico
     expectedStatusCodes:
       - 401
-  - name: Amagno App (Beta)
+  - name: Amagno App
     url: https://web.amagno.app/
     icon: https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico
   - name: Amagno API
-    url: https://amagno.me/api/v2/me
+    url: https://amagno.me/api/v2/server-information
     icon: https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico
-    expectedStatusCodes:
-      - 401
   - name: Amagno API Documentation
     url: https://amagno.me/api/v2
     icon: https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico
