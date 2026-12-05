@@ -1,7 +1,7 @@
-url: https://amagno.me/api/v2/me
+url: https://amagno.me/api/v2/server-information
 status: up
-code: 401
-responseTime: 626
-lastUpdated: 2026-12-05T04:06:27.622Z
+code: 200
+responseTime: 656
+lastUpdated: 2026-12-05T19:16:41.470Z
 startTime: 2021-01-06T18:39:51.000Z
 generator: Upptime <https://github.com/upptime/upptime>
