@@ -13,7 +13,7 @@
     "time": 565,
     "timeDay": 435,
     "timeWeek": 538,
-    "timeMonth": 577,
+    "timeMonth": 578,
     "timeYear": 560,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 997,
     "timeDay": 323,
     "timeWeek": 433,
-    "timeMonth": 425,
+    "timeMonth": 426,
     "timeYear": 1181,
     "dailyMinutesDown": {
       "2026-03-07": 27,
@@ -54,7 +54,7 @@
     "time": 289,
     "timeDay": 289,
     "timeWeek": 361,
-    "timeMonth": 307,
+    "timeMonth": 309,
     "timeYear": 288,
     "dailyMinutesDown": {
       "2026-03-07": 27,
@@ -93,7 +93,7 @@
     "time": 624,
     "timeDay": 520,
     "timeWeek": 610,
-    "timeMonth": 629,
+    "timeMonth": 630,
     "timeYear": 614,
     "dailyMinutesDown": {
       "2026-03-07": 27
@@ -113,7 +113,7 @@
     "time": 785,
     "timeDay": 715,
     "timeWeek": 854,
-    "timeMonth": 1008,
+    "timeMonth": 1002,
     "timeYear": 937,
     "dailyMinutesDown": {
       "2026-03-07": 27
@@ -133,7 +133,7 @@
     "time": 587,
     "timeDay": 634,
     "timeWeek": 827,
-    "timeMonth": 835,
+    "timeMonth": 837,
     "timeYear": 659,
     "dailyMinutesDown": {}
   },
@@ -143,11 +143,11 @@
     "icon": "https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico",
     "slug": "amagno-de",
     "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "81.49%",
-    "uptimeWeek": "93.77%",
-    "uptimeMonth": "98.57%",
-    "uptimeYear": "99.83%",
+    "uptime": "99.90%",
+    "uptimeDay": "75.88%",
+    "uptimeWeek": "92.97%",
+    "uptimeMonth": "98.38%",
+    "uptimeYear": "99.82%",
     "time": 1335,
     "timeDay": 833,
     "timeWeek": 1095,
@@ -159,7 +159,7 @@
       "2026-10-06": 18,
       "2026-12-19": 361,
       "2026-12-25": 256,
-      "2026-12-26": 10
+      "2026-12-26": 91
     }
   },
   {
@@ -169,14 +169,14 @@
     "slug": "amagno-ch",
     "status": "down",
     "uptime": "98.67%",
-    "uptimeDay": "82.16%",
-    "uptimeWeek": "93.92%",
-    "uptimeMonth": "98.60%",
-    "uptimeYear": "99.80%",
+    "uptimeDay": "76.55%",
+    "uptimeWeek": "93.12%",
+    "uptimeMonth": "98.42%",
+    "uptimeYear": "99.78%",
     "time": 1574,
     "timeDay": 702,
     "timeWeek": 833,
-    "timeMonth": 882,
+    "timeMonth": 881,
     "timeYear": 1262,
     "dailyMinutesDown": {
       "2026-01-01": 20,
@@ -189,7 +189,7 @@
       "2026-03-16": 91,
       "2026-12-19": 356,
       "2026-12-25": 252,
-      "2026-12-26": 5
+      "2026-12-26": 86
     }
   },
   {
@@ -198,15 +198,15 @@
     "icon": "https://amagno.de/wp-content/uploads/2018/02/favicon-2.ico",
     "slug": "amagno-co-uk",
     "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "82.83%",
-    "uptimeWeek": "94.06%",
-    "uptimeMonth": "98.63%",
-    "uptimeYear": "99.40%",
+    "uptime": "99.84%",
+    "uptimeDay": "77.22%",
+    "uptimeWeek": "93.26%",
+    "uptimeMonth": "98.45%",
+    "uptimeYear": "99.39%",
     "time": 1716,
     "timeDay": 603,
     "timeWeek": 758,
-    "timeMonth": 851,
+    "timeMonth": 853,
     "timeYear": 1589,
     "dailyMinutesDown": {
       "2026-01-01": 20,
@@ -243,7 +243,7 @@
       "2026-06-21": 92,
       "2026-12-19": 352,
       "2026-12-25": 247,
-      "2026-12-26": 0
+      "2026-12-26": 81
     }
   }
 ]
